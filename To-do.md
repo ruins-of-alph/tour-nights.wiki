@@ -1,9 +1,11 @@
 **RoA Room Tour Nights to-do:**
 
 _Recruitment_
+
 *Pan-Am and Asian Conversion: find hosts and assistants.
 
 _Spreadsheet_
+
 * Improve tour night tier bold feature (make it unique).
 *Check for inconsistencies with times.
 * Display multiple URLs for Replays.
