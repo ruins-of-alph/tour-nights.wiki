@@ -34,6 +34,7 @@ _Spreadsheet_
 * Banlist Notes Column
 * Update standings check when not sorted.
 * Shared Aliases.
+* Ruby (120+) / Sapphire (140+) / Emerald (160+) / Pink Diamond (180+) / Platinum (200+) / Terrestrial (220+) / Lunar (240+) / Jovian Orange (260+) / Solar (280+) / Cosmic Black (300+) 
 
 _Outside_
 * Find more ways to bring attention: PS! News,  Bot communication etc.
