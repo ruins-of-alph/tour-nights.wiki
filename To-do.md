@@ -8,6 +8,7 @@ _Spreadsheet_
 
 * Improve tour night tier bold feature (make it unique).
 * Check for inconsistencies with times.
+* Display last date a host hosted.
 * Display multiple URLs for Replays.
 * Lock/Unlock toggle.
 * Macros incorporated in the spreadsheet interface.
