@@ -26,7 +26,7 @@ _Spreadsheet Standings_
 1. All Standings - Filter standings by time periods?
 2. All Standings - Update standings check when not sorted.
 3. All Standings - First won / hosted / tier played; Last won / hosted / tier played columns
-4. Host Standings- Add rank symbol to host standings and automate former hosts/assistants.
+4. Host Standings- Add rank symbol to host standings (to use with filter).
 5. Host / Winner Standings - Ruby (120+) / Sapphire (140+) / Emerald (160+) / Pink Diamond (180+) / Platinum (200+) / Terrestrial (220+) / Lunar (240+) / Jovian Orange (260+) / Solar (280+) / Cosmic Black (300+)
 6. Tiers Standings - Prevent brackets in tier standings.
 
