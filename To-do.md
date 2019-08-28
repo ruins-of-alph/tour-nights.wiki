@@ -43,7 +43,7 @@ _Spreadsheet Other_
 
 1. Schedule - Improve tour night tier bold feature (make it unique).
 2. Schedule - Check for inconsistencies with times.
-3. Schedule - Extend filters to Hosts/Winners and Tiers/Winners.
+3. Schedule - Extend righthand filter to tiers.
 4. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
 5. Banlist - Notes Column
 6. Changes - link posts as proof.
