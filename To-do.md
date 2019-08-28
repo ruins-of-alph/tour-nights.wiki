@@ -45,6 +45,7 @@ _Spreadsheet Other_
 2. Schedule - Check for inconsistencies with times.
 3. Schedule - Extend righthand filter to tiers.
 4. Schedule - Time machine filter for Upcoming Night's Tiers.
+5. Schedule - Asian DST toggle.
 5. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
 6. Banlist - Notes Column
 7. Changes - link posts as proof.
