@@ -33,8 +33,9 @@ _Spreadsheet_
 * Singular and plural check bottom of manual.
 * Banlist Notes Column
 * Update standings check when not sorted.
-* Shared Aliases.
-* Ruby (120+) / Sapphire (140+) / Emerald (160+) / Pink Diamond (180+) / Platinum (200+) / Terrestrial (220+) / Lunar (240+) / Jovian Orange (260+) / Solar (280+) / Cosmic Black (300+) 
+* Deal with Shared Aliases.
+* Ruby (120+) / Sapphire (140+) / Emerald (160+) / Pink Diamond (180+) / Platinum (200+) / Terrestrial (220+) / Lunar (240+) / Jovian Orange (260+) / Solar (280+) / Cosmic Black (300+)
+* First won / hosted / tier played; Last won / hosted / tier played columns
 
 _Outside_
 * Find more ways to bring attention: PS! News,  Bot communication etc.
