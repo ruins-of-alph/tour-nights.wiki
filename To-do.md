@@ -8,10 +8,11 @@ _Recruitment_
 
 _Spreadsheet Schedule_
 
-1. Schedule - Improve tour night tier bold feature (make it unique).
-2. Schedule - Extend righthand filter to tiers.
+1. Schedule - Hidden Timezone columns that can be revealed when you want to screenshot.
+2. Schedule - Improve tour night tier bold feature (make it unique).
 3. Schedule - Time machine filter for Upcoming Night's Tiers.
-4. Schedule - Hidden Timezone columns that can be revealed when you want to screenshot.
+4. Schedule - Extend righthand filter to tiers.
+5. Schedule - Counts in brackets in right hand filter.
 
 _Spreadsheet Chronology_
 
