@@ -42,12 +42,11 @@ _Spreadsheet Aliases_
 _Spreadsheet Other_
 
 1. Schedule - Improve tour night tier bold feature (make it unique).
-2. Schedule - Ultimate DST Solution - input in the time for the respective time slot's timezone and have a euro and american DST toggle.
-3. Schedule - Extend righthand filter to tiers.
-4. Schedule - Time machine filter for Upcoming Night's Tiers.
-5. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
-6. Banlist - Notes Column
-7. Changes - link posts as proof.
+2. Schedule - Extend righthand filter to tiers.
+3. Schedule - Time machine filter for Upcoming Night's Tiers.
+4. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
+5. Banlist - Notes Column
+6. Changes - link posts as proof.
 
 _Outside_
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
