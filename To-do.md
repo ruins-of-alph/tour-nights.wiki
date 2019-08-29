@@ -12,7 +12,7 @@ _Spreadsheet Schedule_
 2. Schedule - Improve tour night tier bold feature (make it unique).
 3. Schedule - Time machine filter for Upcoming Night's Tiers.
 4. Schedule - Extend righthand filter to tiers.
-5. Schedule - Counts in brackets in right hand filter.
+5. Schedule - Counts in brackets after names in right hand filter.
 
 _Spreadsheet Chronology_
 
