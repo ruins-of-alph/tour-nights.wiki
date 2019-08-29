@@ -5,14 +5,17 @@ _Recruitment_
 1. Fill up hosting slots (Asian)
 2. Fill up assistant slots.
 3. Have a few dormant slots.
+4. Make and fill up Director slots.
 
 _Spreadsheet Schedule_
 
-1. Schedule - Hidden Timezone columns that can be revealed when you want to screenshot.
-2. Schedule - Improve tour night tier bold feature (make it unique).
-3. Schedule - Time machine filter for Upcoming Night's Tiers.
-4. Schedule - Extend righthand filter to tiers.
-5. Schedule - Counts in brackets after names in right hand filter.
+1. Automated switching to daylight saving times (Script).
+2. Hidden Timezone columns that can be revealed when you want to screenshot.
+3. Add counts in brackets in names in pool feature.
+4. Improve tour night tier bold feature (make it unique).
+5. Time machine filter for Upcoming Night's Tiers.
+6. Extend righthand filter to tiers.
+7. Add counts in brackets after names in right hand filter.
 
 _Spreadsheet Chronology_
 
@@ -50,8 +53,8 @@ _Spreadsheet Aliases_
 _Spreadsheet Other_
 
 1. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
-2. Banlist - Notes Column
-3. Changes - link posts as proof.
+2. Banlist - Notes Column - fill in.
+3. Changes - Fill in a lot more examples and link posts as proof.
 
 _Outside_
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
