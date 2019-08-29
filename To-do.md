@@ -6,6 +6,13 @@ _Recruitment_
 2. Fill up assistant slots.
 3. Have a few dormant slots.
 
+_Spreadsheet Schedule_
+
+1. Schedule - Improve tour night tier bold feature (make it unique).
+2. Schedule - Extend righthand filter to tiers.
+3. Schedule - Time machine filter for Upcoming Night's Tiers.
+4. Schedule - Hidden Timezone columns that can be revealed when you want to screenshot.
+
 _Spreadsheet Chronology_
 
 1. Display multiple URLs for Replays.
@@ -41,12 +48,9 @@ _Spreadsheet Aliases_
 
 _Spreadsheet Other_
 
-1. Schedule - Improve tour night tier bold feature (make it unique).
-2. Schedule - Extend righthand filter to tiers.
-3. Schedule - Time machine filter for Upcoming Night's Tiers.
-4. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
-5. Banlist - Notes Column
-6. Changes - link posts as proof.
+1. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
+2. Banlist - Notes Column
+3. Changes - link posts as proof.
 
 _Outside_
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
