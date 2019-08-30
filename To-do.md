@@ -9,11 +9,10 @@ _Recruitment_
 
 _Spreadsheet Schedule_
 
-1. Automated switching to daylight saving times (Script).
-2. Add total counts (before the names) and individual counts in brackets after names in pool feature.
-3. Time machine filter for Upcoming Night's Tiers.
-4. Extend righthand filter to tiers.
-5. Add total count (before the names) and individual counts in brackets after names in right hand filter.
+1. Add total counts (before the names) and individual counts in brackets after names in pool feature.
+2. Time machine filter for Upcoming Night's Tiers.
+3. Extend righthand filter to tiers.
+4. Add total count (before the names) and individual counts in brackets after names in right hand filter.
 
 _Spreadsheet Chronology_
 
