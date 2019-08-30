@@ -12,10 +12,9 @@ _Spreadsheet Schedule_
 1. Automated switching to daylight saving times (Script).
 2. Hidden Timezone columns that can be revealed when you want to screenshot.
 3. Add total counts (before the names) and individual counts in brackets after names in pool feature.
-4. Improve tour night tier bold feature (make it unique).
-5. Time machine filter for Upcoming Night's Tiers.
-6. Extend righthand filter to tiers.
-7. Add total count (before the names) and individual counts in brackets after names in right hand filter.
+4. Time machine filter for Upcoming Night's Tiers.
+5. Extend righthand filter to tiers.
+6. Add total count (before the names) and individual counts in brackets after names in right hand filter.
 
 _Spreadsheet Chronology_
 
