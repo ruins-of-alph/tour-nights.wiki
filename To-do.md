@@ -57,7 +57,7 @@
 2. Banlist - Notes Column - fill in.
 3. Changes - Fill in a lot more examples and link posts as proof.
 4. Config sheet - importing/exporting, changing colors, setting schedules.
-5. Manual - 8 slots (RBY - Spotlight) for Credits
+5. Manual - 7 slots (RBY - Spotlight) for Credits
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
