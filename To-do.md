@@ -16,6 +16,8 @@ _Spreadsheet Schedule_
 5. Extend righthand filter to tiers.
 6. Add total count (before the names) and individual counts in brackets after names in right hand filter.
 7. Change color of righthand filter according to Hosts, Tiers, Winners.
+8. Add Host Signups OP generator.
+9. Add Host Signups Log.
 
 _Spreadsheet Chronology_
 
