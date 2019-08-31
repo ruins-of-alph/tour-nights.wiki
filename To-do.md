@@ -9,12 +9,13 @@ _Recruitment_
 
 _Spreadsheet Schedule_
 
-1. Change color of pools according to Hosts, Tiers, Winners.
-2. Add total counts (before the names) and individual counts in brackets after names in pool feature.
-3. Time machine filter for Upcoming Night's Tiers.
-4. Extend righthand filter to tiers.
-5. Add total count (before the names) and individual counts in brackets after names in right hand filter.
-6. Change color of righthand filter according to Hosts, Tiers, Winners.
+1. Automate Screenshots: Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> Update Thread Image
+2. Change color of pools according to Hosts, Tiers, Winners.
+3. Add total counts (before the names) and individual counts in brackets after names in pool feature.
+4. Time machine filter for Upcoming Night's Tiers.
+5. Extend righthand filter to tiers.
+6. Add total count (before the names) and individual counts in brackets after names in right hand filter.
+7. Change color of righthand filter according to Hosts, Tiers, Winners.
 
 _Spreadsheet Chronology_
 
