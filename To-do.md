@@ -1,13 +1,13 @@
 # RoA Room Tour Nights to-do
 
-_Recruitment_
+## Recruitment
 
 1. Fill up hosting slots (Asian)
 2. Fill up assistant slots.
 3. Have a few dormant slots.
 4. Make and fill up Director slots.
 
-_Spreadsheet Schedule_
+## Spreadsheet Schedule
 
 1. Automate Screenshots: (4AM Eastern) Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> (6AM) Update Thread Image
 2. Change color of pools according to Hosts, Tiers, Winners.
@@ -19,7 +19,7 @@ _Spreadsheet Schedule_
 8. Add Host Signups OP generator.
 9. Add Host Signups Log.
 
-_Spreadsheet Chronology_
+## Spreadsheet Chronology
 
 1. Display multiple URLs for Replays.
 2. Lock/Unlock toggle.
@@ -34,7 +34,7 @@ _Spreadsheet Chronology_
 11. Tournament Size column, Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
 12. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
 
-_Spreadsheet Standings_
+## Spreadsheet Standings
 
 1. All Standings - Filter standings by time periods?
 2. All Standings - Update standings check when not sorted.
@@ -43,7 +43,7 @@ _Spreadsheet Standings_
 5. Host / Winner Standings - Ruby (120+) / Sapphire (140+) / Emerald (160+) / Pink Diamond (180+) / Platinum (200+) / Terrestrial (220+) / Lunar (240+) / Jovian Orange (260+) / Solar (280+) / Cosmic Black (300+)
 6. Tiers Standings - Prevent brackets in tier standings.
 
-_Spreadsheet Aliases_
+## Spreadsheet Aliases
 
 1. Fix alias ranges.
 2. Specify alias with double bracket check.
@@ -52,14 +52,14 @@ _Spreadsheet Aliases_
 5. Treat names with spaces as the same name (PS Aliases)?
 6. Deal with Shared Aliases.
 
-_Spreadsheet Other_
+## Spreadsheet Other
 
 1. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
 2. Banlist - Notes Column - fill in.
 3. Changes - Fill in a lot more examples and link posts as proof.
 4. Config sheet - importing/exporting, changing colors, setting schedules.
 
-_Outside_
+## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
 2. Hosting powers control - tours cooldown in anticipation of a night, prevent hosting outside of hours (warning?)
 3. PS Suggestions.
