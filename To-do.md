@@ -9,7 +9,7 @@ _Recruitment_
 
 _Spreadsheet Schedule_
 
-1. Automate Screenshots: Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> Update Thread Image
+1. Automate Screenshots: (4AM Eastern) Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> (6AM) Update Thread Image
 2. Change color of pools according to Hosts, Tiers, Winners.
 3. Add total counts (before the names) and individual counts in brackets after names in pool feature.
 4. Time machine filter for Upcoming Night's Tiers.
