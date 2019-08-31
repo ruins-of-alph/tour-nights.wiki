@@ -54,6 +54,7 @@ _Spreadsheet Other_
 1. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
 2. Banlist - Notes Column - fill in.
 3. Changes - Fill in a lot more examples and link posts as proof.
+4. Config sheet - importing/exporting, changing colors, setting schedules.
 
 _Outside_
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
