@@ -1,5 +1,4 @@
 # RoA Room Tour Nights to-do
-___
 
 _Recruitment_
 
