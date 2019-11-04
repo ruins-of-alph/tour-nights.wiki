@@ -26,13 +26,13 @@
 4. Way to disable add row button?
 5. Fix empty links in posts.
 6. Retrospectively add PS! Aliases in brackets. (before #60)
-7. Add Steps to chronology sheet error checker, look when automated post is referenced, (highlight automated post cell?)
-8. Correct Replay check. Check for "replay" instead of "play", also.
+7. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
+8. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
 9. Correct Replay/Tiers/Winners check (use iferror in cells).
-10. Check Post URL form.
-11. Tournament Size column, Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
+10. Check to make sure Post URLS have page numbers in them.
+11. Force ", " spacing in tiers, winner and replay cells.
 12. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-13. Force ", " spacing in tiers, winner and replay cells.
+13. Tournament Size column, Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
 
 ## Spreadsheet Standings
 
