@@ -20,8 +20,8 @@
 
 ## Spreadsheet Chronology
 
-1. Display multiple URLs for Replays.
-2. Lock/Unlock toggle.
+1. Display multiple URLs for Replays (tooltip).
+2. Lock/Unlock toggle to secure data.
 3. Macros incorporated in the spreadsheet interface.
 4. Way to disable add row button?
 5. Fix empty links in posts.
@@ -32,6 +32,7 @@
 10. Check Post URL form.
 11. Tournament Size column, Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
 12. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
+13. Force ", " spacing in tiers, winner and replay cells.
 
 ## Spreadsheet Standings
 
