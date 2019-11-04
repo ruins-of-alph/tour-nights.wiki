@@ -32,7 +32,8 @@
 10. Check to make sure Post URLS have page numbers in them.
 11. Force ", " spacing in tiers, winner and replay cells.
 12. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-13. Tournament Size column, Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
+13. DST adjustment for setting dates.
+14. Tournament Size column, Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
 
 ## Spreadsheet Standings
 
