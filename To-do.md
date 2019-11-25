@@ -56,10 +56,11 @@
 ## Spreadsheet Other
 
 1. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
-2. Banlist - Notes Column - fill in.
-3. Changes - Fill in a lot more examples and link posts as proof.
-4. Config sheet - importing/exporting, changing colors, setting schedules.
-5. Manual - 7 slots (RBY - Spotlight) for Credits
+2. Cases - Correct 'false' uppercase/lowercase to read "false" instead of it being converted to 0.
+3. Banlist - Notes Column - fill in.
+4. Changes - Fill in a lot more examples and link posts as proof.
+5. Config sheet - importing/exporting, changing colors, setting schedules.
+6. Manual - 7 slots (RBY - Spotlight) for Credits
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
