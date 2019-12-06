@@ -2,10 +2,9 @@
 
 ## Recruitment
 
-1. Fill up hosting slots (Asian)
-2. Fill up assistant slots.
-3. Have a few dormant slots.
-4. Make and fill up Director slots.
+1. Fill up remaining hosting and assistant slots.
+3. Fill up monitors.
+4. Fill up Director slots.
 
 ## Spreadsheet Schedule
 
@@ -60,7 +59,6 @@
 3. Banlist - Notes Column - fill in.
 4. Changes - Fill in a lot more examples and link posts as proof.
 5. Config sheet - importing/exporting, changing colors, setting schedules.
-6. Manual - 7 slots (RBY - Spotlight) for Credits
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
