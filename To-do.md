@@ -3,7 +3,8 @@
 ## Recruitment
 
 1. Fill up remaining hosting and assistant slots.
-3. Fill up monitors.
+2. Fill up monitors.
+3. Fill up Backup Hosts.
 4. Fill up Director slots.
 
 ## Spreadsheet Schedule
