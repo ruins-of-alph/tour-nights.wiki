@@ -42,9 +42,10 @@
 
 1. All Standings - Filter standings by time periods?
 2. All Standings - Update standings check when not sorted.
-3. All Standings - First won / hosted / tier played; Last won / hosted / tier played columns
-4. Host Standings- Add rank symbol to host standings (to use with filter).
-5. Tiers Standings - Prevent brackets in tier standings.
+3. All Standings - First won / hosted / tier played; Last won / hosted / tier played columns.
+4. All Standings - Mean Size, Size Graphs.
+5. Host Standings- Add current rank symbol to host standings (to use with filter).
+6. Tiers Standings - Prevent brackets in tier standings.
 
 ## Spreadsheet Aliases
 
@@ -62,6 +63,7 @@
 3. Banlist - Notes Column - fill in.
 4. Changes - Fill in a lot more examples and link posts as proof.
 5. Config sheet - importing/exporting, changing colors, setting schedules.
+6. Cases or new sheet - Add All Hosts, All Tiers, All Winners, All Sizes and All Dates columns.
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
