@@ -63,7 +63,7 @@
 3. Banlist - Notes Column - fill in.
 4. Changes - Fill in a lot more examples and link posts as proof.
 5. Config sheet - importing/exporting, changing colors, setting schedules.
-6. Cases or new sheet - All Tiers, All Sizes, All Hosts.
+6. Cases or new sheet - All Tiers, All Sizes.
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
