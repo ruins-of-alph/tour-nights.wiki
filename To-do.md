@@ -63,7 +63,7 @@
 3. Banlist - Notes Column - fill in.
 4. Changes - Fill in a lot more examples and link posts as proof.
 5. Config sheet - importing/exporting, changing colors, setting schedules.
-6. Automate preparing of Discord tagging, PS Room announcements and tournament names.
+6. Add more themes for tournament/discord announcing.
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
