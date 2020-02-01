@@ -65,6 +65,7 @@
 4. Changes - Fill in a lot more examples and link posts as proof.
 5. Config sheet - importing/exporting, changing colors, setting schedules.
 6. Manual - Add Ordinal Numbers, LGPE/Stadium and Asian, Euro, Pan-Am to tournament names.
+7. Manual - Add Time Parameter to Automated Messages.
 
 ## Outside
 1. Find more ways to bring attention: PS! News,  Bot communication etc.
