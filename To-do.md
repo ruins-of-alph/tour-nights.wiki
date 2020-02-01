@@ -36,7 +36,7 @@
 12. Force ", " spacing in tiers, winner and replay cells.
 13. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
 14. DST adjustment for setting dates.
-15. Timeslot column, Week Column, Start Time, End Time, Runners-up Columns?
+15. Start Time, End Time, Runners-up Columns?
 16. Correct number of line breaks in posts.
 
 ## Spreadsheet Standings
