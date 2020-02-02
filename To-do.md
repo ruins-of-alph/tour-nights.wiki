@@ -18,7 +18,6 @@
 7. Add Host Signups OP generator.
 8. Add Host Signups Log.
 9. Filters dependent on the tour and timeslots, rather than generation strings, e.g. "RBY", "GSC" and modulos.
-10. Fix Next tour night bolding for SM.
 
 ## Spreadsheet Chronology
 
