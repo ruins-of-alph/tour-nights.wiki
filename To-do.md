@@ -57,13 +57,15 @@
 
 ## Spreadsheet Other
 
-1. Cases - Find what causes the cases bottom black row spam bug. (maybe extra trigger or prevent users from adding a row manually?)
-2. Cases - Correct 'false' uppercase/lowercase to read "false" instead of it being converted to 0.
-3. Banlist - Notes Column - fill in.
-4. Changes - Fill in a lot more examples and link posts as proof.
-5. Config sheet - importing/exporting, changing colors, setting schedules.
+1. Cases - Correct 'false' uppercase/lowercase to read "false" instead of it being converted to 0.
+2. Banlist - Notes Column - fill in.
+3. Changes - Fill in a lot more examples and link posts as proof.
+4. Config sheet - importing/exporting, changing colors, setting schedules.
 
 ## Outside
-1. Find more ways to bring attention: PS! News,  Bot communication etc.
-2. Hosting powers control - tours cooldown in anticipation of a night, prevent hosting outside of hours (warning?)
-3. PS Suggestions.
+1. PS! News
+2. PS Suggestions related to tournaments / notifications.
+3. Bot: Tours cooldown in anticipation of a night and preventing hosting outside of hours (warning).
+4. Bot: Display of tour night schedule.
+5. Bot: Automated notifications.
+6. Bot: Automated starts.
