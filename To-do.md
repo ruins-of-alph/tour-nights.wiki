@@ -39,12 +39,12 @@
 
 ## Spreadsheet Standings
 
-1. All Standings - Filter standings by time periods?
-2. All Standings - Update standings check when not sorted.
-3. All Standings - Mean Size, Size Graphs.
-4. All Standings - Auto-correct case in standings.
-5. Host Standings- Add current rank symbol to host standings (to use with filter).
-6. Tiers Standings - Prevent brackets in tier standings.
+1. All Standings: Filter standings by time periods?
+2. All Standings: Update standings check when not sorted.
+3. All Standings: Mean Size, Size Graphs.
+4. All Standings: Auto-correct case in standings.
+5. Host Standings: Add current rank symbol to host standings (to use with filter).
+6. Tiers Standings: Prevent brackets in tier standings.
 
 ## Spreadsheet Aliases
 
