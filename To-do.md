@@ -65,7 +65,8 @@
 ## Outside
 1. PS! News
 2. PS Suggestions related to tournaments / notifications.
-3. Bot: Tours cooldown in anticipation of a night and prevention of hosting outside of hours (warning).
-4. Bot: Display of tour night schedule.
-5. Bot: Automated notifications.
-6. Bot: Automated starts.
+3. Bot: Tours cooldown in anticipation of a night
+4. Bot: Prevention of hosting outside of hours (warning).
+5. Bot: Display of tour night schedule.
+6. Bot: Automated notifications.
+7. Bot: Automated starts.
