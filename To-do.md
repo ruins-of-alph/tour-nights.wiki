@@ -17,7 +17,6 @@
 6. Change color of righthand filter according to Hosts, Tiers, Winners.
 7. Add Host Signups OP generator.
 8. Add Host Signups Log.
-9. Filters dependent on the tour and timeslots, rather than generation strings, e.g. "RBY", "GSC" and modulos.
 
 ## Spreadsheet Chronology
 
