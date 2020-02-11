@@ -26,7 +26,7 @@
 4. Way to disable add row button?
 5. Fix empty links in posts.
 6. Retrospectively add PS! Aliases in brackets. (before #60)
-7. Retrospectively add Sizes.
+7. Retrospectively add Sizes (before Week 134)
 8. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
 9. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
 10. Correct Replay/Tiers/Winners check (use iferror in cells).
