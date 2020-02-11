@@ -32,10 +32,11 @@
 10. Correct Replay/Tiers/Winners check (use iferror in cells).
 11. Check to make sure Post URLS have page numbers in them.
 12. Force ", " spacing in tiers, winner and replay cells.
-13. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-14. DST adjustment for setting dates.
-15. Start Time, End Time, Runners-up Columns?
-16. Correct number of line breaks in posts.
+13. Prevent trailing linebreaks.
+14. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
+15. DST adjustment for setting dates.
+16. Start Time, End Time, Runners-up Columns?
+17. Correct number of line breaks in posts.
 
 ## Spreadsheet Standings
 
@@ -43,8 +44,9 @@
 2. All Standings: Update standings check when not sorted.
 3. All Standings: Mean Size, Size Graphs.
 4. All Standings: Auto-correct case in standings.
-5. Host Standings: Add current rank symbol to host standings (to use with filter).
-6. Tiers Standings: Prevent brackets in tier standings.
+5. All Standings: Prevent Date Errors when an entry is empty.
+6. Host Standings: Add current rank symbol to host standings (to use with filter).
+7. Tiers Standings: Prevent brackets in tier standings.
 
 ## Spreadsheet Aliases
 
