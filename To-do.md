@@ -25,7 +25,7 @@
 3. Macros incorporated in the spreadsheet interface.
 4. Way to disable add row button?
 5. Fix empty links in posts.
-6. Retrospectively add PS! Aliases in brackets. (before #57)
+6. Retrospectively add PS! Aliases in brackets. (before #55)
 7. Retrospectively add Sizes (before Week 134)
 8. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
 9. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
