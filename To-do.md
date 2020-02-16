@@ -35,7 +35,7 @@
 13. Prevent trailing linebreaks.
 14. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
 15. DST adjustment for setting dates.
-16. Start Time, End Time, Runners-up Columns?
+16. Start Time, End Time, Runners-up, Monitor Check Columns?
 17. Correct number of line breaks in posts.
 
 ## Spreadsheet Standings
