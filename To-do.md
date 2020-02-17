@@ -45,8 +45,9 @@
 3. All Standings: Mean Size, Size Graphs.
 4. All Standings: Auto-correct case in standings.
 5. All Standings: Prevent Date Errors when an entry is empty.
-6. Host Standings: Add current rank symbol to host standings (to use with filter).
-7. Tiers Standings: Prevent brackets in tier standings.
+6. Winner Standings: List tournaments won?
+7. Host Standings: Add current rank symbol to host standings (to use with filter).
+8. Tiers Standings: Prevent brackets in tier standings.
 
 ## Spreadsheet Aliases
 
