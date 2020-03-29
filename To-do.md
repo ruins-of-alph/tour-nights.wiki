@@ -9,7 +9,7 @@
 
 ## Spreadsheet Schedule
 
-1. Automate Screenshots: (4AM Eastern) Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> (6AM) Update Thread Image
+1. Automate Screenshots: (2AM Eastern) Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> (4AM) Update Thread Image
 2. Add total counts (before the names) and individual counts in brackets after names in pool feature.
 3. Time machine filter for Upcoming Night's Tiers.
 4. Extend righthand filter to tiers.
