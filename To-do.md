@@ -30,13 +30,12 @@
 8. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
 9. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
 10. Correct Replay/Tiers/Winners check (use iferror in cells).
-11. Check to make sure Post URLS have page numbers in them.
-12. Force ", " spacing in tiers, winner and replay cells.
-13. Prevent trailing linebreaks.
-14. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-15. DST adjustment for setting dates.
-16. Start Time, End Time, Runners-up, Monitor Check Columns?
-17. Correct number of line breaks in posts.
+11. Force ", " spacing in tiers, winner and replay cells.
+12. Prevent trailing linebreaks.
+13. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
+14. DST adjustment for setting dates.
+15. Start Time, End Time, Runners-up, Monitor Check Columns?
+16. Correct number of line breaks in posts.
 
 ## Spreadsheet Standings
 
