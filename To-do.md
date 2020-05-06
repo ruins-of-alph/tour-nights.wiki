@@ -36,6 +36,7 @@
 14. DST adjustment for setting dates.
 15. Start Time, End Time, Runners-up, Monitor Check Columns?
 16. Correct number of line breaks in posts.
+17. Auto-add Chronology rows 15 minutes before if not already done.
 
 ## Spreadsheet Standings
 
