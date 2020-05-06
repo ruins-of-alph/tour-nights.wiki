@@ -71,5 +71,8 @@
 3. Bot: Tours cooldown in anticipation of a night
 4. Bot: Prevention of hosting outside of hours (warning).
 5. Bot: Display of tour night schedule.
-6. Bot: Automated notifications.
+6. Bot: Automated notifications. 
+    * tour_night channel: send messages when a spreadsheet row is automatically added and alert host/assistant.
+    * tour_night channel: otherwise, if already added, send a message of who added the row.
+    * old_gens channel: send messages as the host on discord and PS.
 7. Bot: Automated starts.
