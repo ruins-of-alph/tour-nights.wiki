@@ -21,22 +21,22 @@
 ## Spreadsheet Chronology
 
 1. Display multiple URLs for Replays (tooltip).
-2. Lock/Unlock toggle to secure data.
-3. Macros incorporated in the spreadsheet interface.
-4. Way to disable add row button?
-5. Fix empty links in posts.
-6. Retrospectively add PS! Aliases in brackets. (before #40)
-7. Retrospectively add Sizes (before Week 134)
-8. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
-9. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
-10. Correct Replay/Tiers/Winners check (use iferror in cells).
+2. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
+3. Retrospectively add PS! Aliases in brackets. (before #40)
+4. Retrospectively add Sizes (before Week 134)
+5. Macros incorporated in the spreadsheet interface.
+6. Way to disable add row button?
+7. Fix empty links in posts.
+8. Lock/Unlock toggle to secure data.
+9. Correct Replay/Tiers/Winners check (use iferror in cells).
+10. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
 11. Force ", " spacing in tiers, winner and replay cells.
 12. Prevent trailing linebreaks.
-13. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-14. DST adjustment for setting dates.
-15. Start Time, End Time, Runners-up, Monitor Check Columns?
-16. Correct number of line breaks in posts.
-17. Auto-add Chronology rows 15 minutes before if not already done.
+13. DST adjustment for setting dates.
+14. Start Time, End Time, Runners-up, Monitor Check Columns?
+15. Correct number of line breaks in posts.
+16. Auto-add Chronology rows 15 minutes before if not already done.
+17. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
 
 ## Spreadsheet Standings
 
