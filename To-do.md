@@ -28,8 +28,7 @@
 6. Way to disable add row button?
 7. Fix empty links in posts.
 8. Lock/Unlock toggle to secure data.
-9. Correct Replay/Tiers/Winners check (use iferror in cells).
-10. Add Steps to chronology sheet error checker, including highlighting/preventing automated post from displaying before it's time.
+10. Add Steps to chronology sheet error checker.
 11. Force ", " spacing in tiers, winner and replay cells.
 12. Prevent trailing linebreaks.
 13. DST adjustment for setting dates.
