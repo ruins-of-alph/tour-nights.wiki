@@ -29,13 +29,11 @@
 7. Fix empty links in posts.
 8. Lock/Unlock toggle to secure data.
 10. Add Steps to chronology sheet error checker.
-11. Force ", " spacing in tiers, winner and replay cells.
-12. Prevent trailing linebreaks.
-13. DST adjustment for setting dates.
-14. Start Time, End Time, Runners-up, Monitor Check Columns?
-15. Correct number of line breaks in posts.
-16. Auto-add Chronology rows 15 minutes before if not already done.
-17. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
+11. DST adjustment for setting dates.
+12. Start Time, End Time, Runners-up, Monitor Check Columns?
+13. Correct number of line breaks in posts.
+14. Auto-add Chronology rows 15 minutes before if not already done.
+15. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
 
 ## Spreadsheet Standings
 
