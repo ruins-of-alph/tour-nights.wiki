@@ -42,7 +42,7 @@
 3. All Standings: Mean Size, Size Graphs.
 4. All Standings: Auto-correct case in standings.
 5. All Standings: Prevent Date Errors when an entry is empty.
-6. All Standings: Final 5 ranks -- Indigo background -- Master (pink), Magna (white), Sacred (gold), Omega (red), Infinite (blue).
+6. All Standings: Final 5 ranks -- Indigo background -- Master (pink), Magna (white), Sacred (gold), Omega (green), Infinite (blue).
 7. Winner Standings: List tournaments won?
 8. Host Standings: Add current rank symbol to host standings (to use with filter).
 9. Tiers Standings: Prevent brackets in tier standings.
