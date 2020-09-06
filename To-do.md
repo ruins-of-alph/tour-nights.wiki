@@ -28,14 +28,14 @@
 6. Way to disable add row button?
 7. Fix empty links in posts.
 8. Lock/Unlock toggle to secure data.
-10. Add Steps to chronology sheet error checker.
-11. DST adjustment for setting dates.
-12. Start Time, End Time, Runners-up, Monitor Check Columns?
-13. Correct number of line breaks in posts.
-14. Auto-add Chronology rows 15 minutes before if not already done.
-15. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-16. Add check that tour night summary posts follow each other (are more than 1 number apart, usually chronological).
-17. Add check that the event numbers follow each other.
+9. Add Steps to chronology sheet error checker.
+10. DST adjustment for setting dates.
+11. Start Time, End Time, Runners-up, Monitor Check Columns?
+12. Correct number of line breaks in posts.
+13. Auto-add Chronology rows 15 minutes before if not already done.
+14. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
+15. Add check that tour night summary posts follow each other (are more than 1 number apart, usually chronological).
+16. Add check that the event numbers follow each other.
 
 ## Spreadsheet Standings
 
