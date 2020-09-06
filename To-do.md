@@ -34,7 +34,8 @@
 13. Correct number of line breaks in posts.
 14. Auto-add Chronology rows 15 minutes before if not already done.
 15. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
-16. Add Check that tour night summary posts follow each other (are more than 1 number apart, usually chronological).
+16. Add check that tour night summary posts follow each other (are more than 1 number apart, usually chronological).
+17. Add check that the event numbers follow each other.
 
 ## Spreadsheet Standings
 
