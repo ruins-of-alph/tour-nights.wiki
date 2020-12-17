@@ -36,6 +36,7 @@
 14. Force OU in Asian and Pan-Am Nights and varying tiers between last week and the other time slots.
 15. Add check that tour night summary posts follow each other (are more than 1 number apart, usually chronological).
 16. Add check that the event numbers, week numbers, tour night numbers follow each other and are unique.
+17. Sprites Toggle column - automatically link to directories, players enter 2 pokemon in each of the existing columns. 
 
 ## Spreadsheet Standings
 
