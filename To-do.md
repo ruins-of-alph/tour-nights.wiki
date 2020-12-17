@@ -37,7 +37,7 @@
 15. Add check that tour night summary posts follow each other (are more than 1 number apart, usually chronological).
 16. Add check that the event numbers, week numbers, tour night numbers follow each other and are unique.
 17. Sprites Toggle column - automatically link to directories, players enter 2 pokemon in each of the existing columns.
-** Yellow (done), Crystal (started), Trozei (first 151), HOME as initial ones.
+* Yellow (done), Crystal (started), Trozei (first 151), HOME as initial ones.
 
 ## Spreadsheet Standings
 
