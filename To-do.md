@@ -38,6 +38,7 @@
 16. Add check that the event numbers, week numbers, tour night numbers follow each other and are unique.
 17. Sprites Toggle column - automatically link to directories, players enter 2 pokemon in each of the existing columns.
 * Yellow (done), Crystal (started), Trozei (first 151), HOME as initial ones.
+18. Repair Sprites (Season 2 onwards)
 
 ## Spreadsheet Standings
 
