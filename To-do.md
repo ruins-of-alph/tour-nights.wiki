@@ -14,7 +14,6 @@
 4. Add total count (before the names) and individual counts in brackets after names in right hand filter.
 5. Add Host Signups OP generator.
 6. Add Host Signups Log.
-7. Fix Spotlight Sunday Host/Winners Pool filter bug.
 
 ## Spreadsheet Chronology
 
