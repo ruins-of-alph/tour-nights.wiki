@@ -15,7 +15,7 @@
 5. Change color of righthand filter according to Hosts, Tiers, Winners.
 6. Add Host Signups OP generator.
 7. Add Host Signups Log.
-8. Fix Spotlight Sunday Host Pool filter bug.
+8. Fix Spotlight Sunday Host/Winners Pool filter bug.
 
 ## Spreadsheet Chronology
 
