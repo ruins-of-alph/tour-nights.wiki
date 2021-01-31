@@ -9,8 +9,8 @@
 ## Spreadsheet Schedule
 
 1. Automate Screenshots: (2AM Eastern) Show Extra Time Zones -> Take Screenshot on VPS -> Save to same URL -> (4AM) Update Thread Image
-2. Add total counts (before the names) and individual counts in brackets after names in pool feature.
-3. Time machine filter for Upcoming Night's Tiers.
+2. Time machine filter for Upcoming Night's Tiers.
+3. Add total counts (before the names) and individual counts in brackets after names in pool feature.
 4. Add total count (before the names) and individual counts in brackets after names in right hand filter.
 5. Add Host Signups OP generator.
 6. Add Host Signups Log.
