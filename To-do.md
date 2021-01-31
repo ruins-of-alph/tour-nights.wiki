@@ -12,10 +12,9 @@
 2. Add total counts (before the names) and individual counts in brackets after names in pool feature.
 3. Time machine filter for Upcoming Night's Tiers.
 4. Add total count (before the names) and individual counts in brackets after names in right hand filter.
-5. Change color of righthand filter according to Hosts, Tiers, Winners.
-6. Add Host Signups OP generator.
-7. Add Host Signups Log.
-8. Fix Spotlight Sunday Host/Winners Pool filter bug.
+5. Add Host Signups OP generator.
+6. Add Host Signups Log.
+7. Fix Spotlight Sunday Host/Winners Pool filter bug.
 
 ## Spreadsheet Chronology
 
