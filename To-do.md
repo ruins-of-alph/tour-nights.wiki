@@ -64,7 +64,7 @@
 2. Banlist: Notes Column - fill in.
 3. Changes: Fill in a lot more examples and link posts as proof.
 4. Config sheet: importing/exporting, changing colors, setting schedules.
-5. Manual: Add Discord tags and filter by Asian/Euro/Pan-Am.
+5. Manual: Add Discord tags and filter by Asian/Euro/Pan-Am for inactivity check.
 
 ## Outside
 1. PS! News
