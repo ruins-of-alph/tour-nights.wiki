@@ -70,7 +70,7 @@
 
 ## Outside
 1. PS! News
-2. PS Suggestions related to tournaments / notifications.
+2. PS Suggestions related to tournaments / notifications: tournament results log.
 3. Bot: Tours cooldown in anticipation of a night
 4. Bot: Prevention of hosting outside of hours (warning).
 5. Bot: Display of tour night schedule.
