@@ -18,7 +18,7 @@
 ## Spreadsheet Chronology
 
 1. Display multiple URLs for Replays (tooltip).
-2. Correct Replay check to look for "https://". Check for "replay" instead of "play", also.
+2. Correct Replay check to look for "https://". Check for "replay" instead of "play", also. And digit count check.
 3. Retrospectively add PS! Aliases in brackets. (before #38)
 4. Retrospectively add Sizes (before Week 134)
 5. Macros incorporated in the spreadsheet interface.
