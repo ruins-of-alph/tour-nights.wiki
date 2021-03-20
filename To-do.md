@@ -65,7 +65,6 @@
 3. Banlist: @etour addrule | tour rules toggle.
 4. Changes: Fill in a lot more examples and link posts as proof.
 5. Config sheet: importing/exporting, changing colors, setting schedules.
-6. Manual: Filter by Asian/Euro/Pan-Am for inactivity check.
 
 ## Outside
 1. PS! News
