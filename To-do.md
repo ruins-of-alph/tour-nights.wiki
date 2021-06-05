@@ -36,6 +36,7 @@
 17. Sprites Toggle column - automatically link to directories, players enter 2 pokemon in each of the existing columns.
 * RG/RB/Yellow/Trozei/Battle Trozei done (finish Crystal shinies next).
 18. Repair Sprite URLs (Season 2 onwards)
+19. Make sure every replay URL appears on hover.
 
 ## Spreadsheet Standings
 
