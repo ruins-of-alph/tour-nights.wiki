@@ -37,6 +37,7 @@
 * RG/RB/Yellow/Trozei/Battle Trozei done (finish Crystal shinies next).
 18. Repair Sprite URLs (Season 2 onwards)
 19. Make sure every replay URL appears on hover.
+20. Check to stop Size of 2 going through.
 
 ## Spreadsheet Standings
 
